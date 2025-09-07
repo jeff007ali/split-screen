@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Split Screen",
+  "version": "1.0",
+  "description": "Open the same website in a split-screen view.",
+  "permissions": ["tabs", "activeTab"],
+  "action": {
+    "default_icon": "icon.png",
+    "default_title": "Split Screen"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+} 

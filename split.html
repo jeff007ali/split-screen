@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Split Screen View</title>
+  <style>
+    body { margin: 0; display: flex; height: 100vh; }
+    iframe { flex: 1; border: none; }
+    iframe#left {
+      border-right: 3px solid #333;
+    }
+    iframe#right {
+      border-left: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="left"></iframe>
+  <iframe id="right"></iframe>
+  <script src="split.js"></script>
+</body>
+</html> 
